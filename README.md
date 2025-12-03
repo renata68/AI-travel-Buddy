@@ -36,13 +36,11 @@ Instead of building a traditional backend server, I used a combination of *no-co
 ---
 
 ## 🎥 Demo Video
-Watch the full walkthrough of the project:
 👉 https://www.loom.com/share/52ed2456795a4e36876141794f2a3156
 
 ---
 
 ## 🌐 Live Deployment
-Try the prototype here:
 👉 https://v0-ai-travel-assitant-ii.vercel.app/
 
 ---
