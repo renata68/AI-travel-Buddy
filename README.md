@@ -1,30 +1,48 @@
-# AI-travel-Buddy
+# 🌍 AI Travel Buddy
 
-### This repository contains my final project for the AI Product Build Specialization.
-### It is a fully working prototype of an AI-powered travel assistant designed to help users choose their next travel destination — and optionally book a trip directly from the chat interface.
-### This project showcases my ability to combine AI and No-Code tools  into one cohesive product experience.
+This repository contains my *final project* for the *AI Product Build Specialization*.
+It is a fully working *AI-powered travel assistant prototype* that helps users make better travel decisions — and optionally book a trip directly through the chat.
 
-## Project Goal
+---
 
-### The goal of this project was to design and build a product that:
+## 🚀 Project Goal
 
-### Helps travelers decide where to go
+The goal of this project was to design and build a product that:
 
-#### Provides AI-driven recommendations
+- Helps travelers decide *where to go*
+- Provides *AI-driven recommendations*
+- Offers a *smooth, chat-based UX*
+- Lets users *book a trip* directly if they choose to
+- Demonstrates a *full small-scale AI product workflow*, from idea → prototype → deployment
 
-### Offers a smooth, friendly chat interface
+This project showcases my ability to combine *AI + No-Code + Frontend development* into one cohesive product experience.
 
-### Lets users book a trip directly if they choose to
+---
 
-### Demonstrates a full small-scale AI product workflow from idea → prototype → deployment
+## 🏗 Frontend Architecture (Vercel)
 
-## Backend Architecture(No-Code)
+The frontend was built using *V0 by Vercel*.
 
-### Instead of building a traditional server, I used a combination of No-Code tools to create a modular backend: N8N, Supabase, Airtable
+---
 
-## Frontend Architecure_(No-Code)
+## 🔧 Backend Architecture (No-Code)
 
-### This frontend was built using V0 by Vercel
+Instead of building a traditional backend server, I used a combination of *no-code tools* to create a modular backend:
 
-## Demo Video(Loom): https://www.loom.com/share/52ed2456795a4e36876141794f2a3156
-## Live Deployment: https://v0-ai-travel-assitant-ii.vercel.app/
+- *N8N* – automation & workflow logic
+- *Airtable* – travel data
+- *Supabase* – database
+
+---
+
+## 🎥 Demo Video
+Watch the full walkthrough of the project:
+👉 https://www.loom.com/share/52ed2456795a4e36876141794f2a3156
+
+---
+
+## 🌐 Live Deployment
+Try the prototype here:
+👉 https://v0-ai-travel-assitant-ii.vercel.app/
+
+---
